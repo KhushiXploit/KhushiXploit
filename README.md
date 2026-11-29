@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I am Khushi Prajapati 👋
 
-<!--
-**KhushiXploit/KhushiXploit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+BCA Cyber Security student at K.R. Mangalam University, Gurugram
+Currently learning Python, Linux, Git & GitHub and Cybersecurity Basics
+Interested in Cybersecurity | Ethical Hacking | Digital Defense
 
-Here are some ideas to get you started:
+## 🛠️ Technical Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Category | Technologies |
+| --- | --- |
+| Languages | Python (Beginner), HTML, Markdown |
+| Tools | Git, GitHub, VS Code, Linux Terminal |
+| Concepts | Cybersecurity Basics, Git Workflows, Process Management, REST APIs, Markdown Documentation |
+
+## 🚀 Featured Projects
+- **cse103-lab-LAB3** - https://github.com/KhushiXploit/cse103-lab-LAB3
+- **KhushiXploit** - My GitHub Profile README
+
+## 🌱 Currently Working On
+- Semester 1 lab projects and building daily problem-solving habits
+- Learning Git, GitHub and Cybersecurity fundamentals
+
+## 🔗 Connect With Me
+- LinkedIn:www.linkedin.com/in/khushi-prajapati-76a001434
+- GitHub: https://github.com/KhushiXploit
+- Email:er_prajapatikhushii3009@outlook.com
